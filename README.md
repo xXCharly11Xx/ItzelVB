@@ -1,43 +1,71 @@
-# 📊 Portafolio de Análisis de Datos
+# Portafolio de Data Analytics – Ronal
 
-Analista de datos en formación con enfoque en SQL, Python y análisis de negocio.  
-Experiencia en análisis de ventas y segmentación de clientes para toma de decisiones.
+Analista de datos enfocado en proyectos de negocio utilizando **Python, SQL y análisis exploratorio** para generar insights accionables.
 
-## 🛠 Tecnologías
-- SQL (SQLite)
-- Python (pandas, matplotlib)
-- Git & GitHub
-- Análisis de negocio
+---
 
-## 📂 Proyectos
+## Proyectos
 
-### 🔹 Sales Analysis (SQL + Python)
-Análisis exploratorio de ventas para identificar ingresos por país, patrones de compra y métricas comerciales.
+### 1. Análisis de ventas con SQL y Python
 
-**Herramientas:** SQL, pandas, matplotlib  
-**Resultados:**
-- Revenue por país
-- Limpieza y modelado de datos
-- Visualización de ventas
-
-👉 Repo:  
+Repositorio:
 https://github.com/xXCharly11Xx/sales-analysis-sql-python
 
+**Descripción:**
+Análisis de ventas de un e-commerce para identificar países con mayor revenue, tendencias de compra y métricas clave de negocio.
+
+**Herramientas:**
+Python · pandas · SQLite · SQL · matplotlib
+
+**Highlights técnicos:**
+
+* Limpieza de datos transaccionales
+* Creación de base SQLite
+* Consultas SQL reales
+* Agregaciones por país
+* Visualización de revenue
+
 ---
 
-### 🔹 Customer Segmentation (RFM)
-Segmentación de clientes usando modelo RFM para identificar clientes Champions, At Risk y potenciales leales.
+### 2. Segmentación de clientes RFM
 
-**Herramientas:** SQL, Python  
-**Resultados:**
-- Segmentación de +4,000 clientes
-- Métricas por segmento
-- Insights de retención
-
-👉 Repo:  
+Repositorio:
 https://github.com/xXCharly11Xx/customer-segmentation-rfm-sql
 
+**Descripción:**
+Segmentación de clientes usando modelo RFM (Recency, Frequency, Monetary) para priorizar estrategias de retención y marketing.
+
+**Herramientas:**
+Python · SQL · pandas · matplotlib
+
+**Highlights técnicos:**
+
+* SQL avanzado con CTEs
+* Cálculo RFM
+* Segmentación de clientes
+* Análisis de revenue por segmento
+* Exportación de datasets procesados
+
 ---
+
+## Habilidades técnicas
+
+* Python (pandas, matplotlib)
+* SQL (SELECT, JOIN, GROUP BY, CTEs)
+* SQLite
+* Análisis exploratorio de datos
+* Limpieza y transformación de datos
+* Visualización
+* Git & GitHub
+
+---
+
+## Sobre mí
+
+Actualmente en formación como Data Analyst con enfoque en proyectos de negocio y portafolio profesional basado en datos reales.
+
+---
+
 
 ## 📬 Contacto
 GitHub: https://github.com/xXCharly11Xx  
