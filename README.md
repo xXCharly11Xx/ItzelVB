@@ -69,5 +69,5 @@ Actualmente en formación como Data Analyst con enfoque en proyectos de negocio 
 
 ## 📬 Contacto
 GitHub: https://github.com/xXCharly11Xx  
-LinkedIn: https://www.linkedin.com/in/itzel-villalobos-barreto-5893a613b/
+LinkedIn: www.linkedin.com/in/itzel-villalobos-barreto
 
